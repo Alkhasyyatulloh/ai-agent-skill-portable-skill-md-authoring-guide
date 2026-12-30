@@ -1,5 +1,10 @@
 # Portable Skill.Md Authoring Guide AI Agent Skill
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+
 A portable SKILL.md authoring guide skill for AI agent (framework-agnostic) that authors portable SKILL.md agent skills that work across Claude Code, Codex, Cursor, Copilot, and Gemini.
 
 This portable SKILL.md authoring guide is for creators and builders who use AI agent (framework-agnostic) and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable portable SKILL.md authoring guide workflow instead of improvising each time.
